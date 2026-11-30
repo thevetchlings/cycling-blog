@@ -1,5 +1,5 @@
 {
-  "last_synced": 1795965718,
+  "last_synced": 1796064748,
   "rides": [
     {
       "id": 906829523,
@@ -5824,6 +5824,19 @@
         "time": "57m"
       },
       "strava_url": "https://www.strava.com/activities/21142892902"
+    },
+    {
+      "id": 21176550310,
+      "type": "ride",
+      "date": "2026-11-30",
+      "title": "Lunch Ride",
+      "body": [],
+      "stats": {
+        "distance": "3.5 km",
+        "elevation": "62 m",
+        "time": "16m"
+      },
+      "strava_url": "https://www.strava.com/activities/21176550310"
     }
   ]
 }
