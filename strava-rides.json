@@ -1,5 +1,5 @@
 {
-  "last_synced": 1796669742,
+  "last_synced": 1796752700,
   "rides": [
     {
       "id": 906829523,
@@ -5850,6 +5850,19 @@
         "time": "13m"
       },
       "strava_url": "https://www.strava.com/activities/21215989330"
+    },
+    {
+      "id": 21275115344,
+      "type": "ride",
+      "date": "2026-12-08",
+      "title": "Afternoon Ride",
+      "body": [],
+      "stats": {
+        "distance": "10.8 km",
+        "elevation": "155 m",
+        "time": "48m"
+      },
+      "strava_url": "https://www.strava.com/activities/21275115344"
     }
   ]
 }
