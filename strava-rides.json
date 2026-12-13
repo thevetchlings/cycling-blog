@@ -1,5 +1,5 @@
 {
-  "last_synced": 1797112431,
+  "last_synced": 1797196311,
   "rides": [
     {
       "id": 906829523,
@@ -5889,6 +5889,32 @@
         "time": "1h 5m"
       },
       "strava_url": "https://www.strava.com/activities/21308241857"
+    },
+    {
+      "id": 21329588905,
+      "type": "ride",
+      "date": "2026-12-13",
+      "title": "Morning Ride",
+      "body": [],
+      "stats": {
+        "distance": "23.1 km",
+        "elevation": "376 m",
+        "time": "56m"
+      },
+      "strava_url": "https://www.strava.com/activities/21329588905"
+    },
+    {
+      "id": 21334098411,
+      "type": "ride",
+      "date": "2026-12-13",
+      "title": "Afternoon Ride",
+      "body": [],
+      "stats": {
+        "distance": "26.3 km",
+        "elevation": "501 m",
+        "time": "1h 20m"
+      },
+      "strava_url": "https://www.strava.com/activities/21334098411"
     }
   ]
 }
