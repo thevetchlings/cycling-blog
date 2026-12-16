@@ -1,5 +1,5 @@
 {
-  "last_synced": 1797297126,
+  "last_synced": 1797386843,
   "rides": [
     {
       "id": 906829523,
@@ -5967,6 +5967,71 @@
         "time": "6m"
       },
       "strava_url": "https://www.strava.com/activities/21342255399"
+    },
+    {
+      "id": 21351081513,
+      "type": "ride",
+      "date": "2026-12-15",
+      "title": "Morning Ride",
+      "body": [],
+      "stats": {
+        "distance": "5.3 km",
+        "elevation": "54 m",
+        "time": "24m"
+      },
+      "strava_url": "https://www.strava.com/activities/21351081513"
+    },
+    {
+      "id": 21353290586,
+      "type": "ride",
+      "date": "2026-12-15",
+      "title": "Morning Ride",
+      "body": [],
+      "stats": {
+        "distance": "1.4 km",
+        "elevation": "24 m",
+        "time": "12m"
+      },
+      "strava_url": "https://www.strava.com/activities/21353290586"
+    },
+    {
+      "id": 21353767501,
+      "type": "ride",
+      "date": "2026-12-15",
+      "title": "Lunch Ride",
+      "body": [],
+      "stats": {
+        "distance": "8.3 km",
+        "elevation": "218 m",
+        "time": "34m"
+      },
+      "strava_url": "https://www.strava.com/activities/21353767501"
+    },
+    {
+      "id": 21354773834,
+      "type": "ride",
+      "date": "2026-12-15",
+      "title": "Afternoon Ride",
+      "body": [],
+      "stats": {
+        "distance": "1.7 km",
+        "elevation": "41 m",
+        "time": "6m"
+      },
+      "strava_url": "https://www.strava.com/activities/21354773834"
+    },
+    {
+      "id": 21355483686,
+      "type": "ride",
+      "date": "2026-12-15",
+      "title": "Afternoon E-Bike Ride",
+      "body": [],
+      "stats": {
+        "distance": "11.7 km",
+        "elevation": "191 m",
+        "time": "34m"
+      },
+      "strava_url": "https://www.strava.com/activities/21355483686"
     }
   ]
 }
